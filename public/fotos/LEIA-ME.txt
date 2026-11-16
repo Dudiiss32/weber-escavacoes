@@ -1,0 +1,18 @@
+FOTOS REAIS DA WEBER ESCAVAÇÕES
+================================
+
+Coloque aqui as fotos reais da empresa com EXATAMENTE estes nomes.
+Enquanto um arquivo não existir, o site mostra um quadro "Foto provisória" no lugar.
+
+  hero.jpg                 -> foto grande do topo (paisagem, mín. 1920px de largura)
+  sobre.jpg                -> foto da seção "Sobre" (retrato ou quadrada)
+  servico-terraplanagem.jpg
+  servico-escavacao.jpg
+  servico-sapatas.jpg
+  equip-escavadeira.jpg
+  equip-miniescavadeira.jpg
+  trabalho-01.jpg ... trabalho-08.jpg   -> galeria de trabalhos
+  og.jpg                   -> imagem de compartilhamento (1200x630)
+
+Dicas: JPG, até ~400 KB cada (use https://squoosh.app para comprimir).
+Para mudar nomes, legendas ou quantidade de fotos: src/config/site.ts

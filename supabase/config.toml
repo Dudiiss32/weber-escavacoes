@@ -1,0 +1,4 @@
+# A função é pública (recebe o formulário do site), então não exige JWT.
+# A proteção é feita dentro dela: validação, honeypot e limite por IP.
+[functions.orcamento]
+verify_jwt = false
