@@ -12,18 +12,18 @@ React + Vite + TypeScript + CSS puro. Backend no Supabase (banco, login do paine
 | --- | --- |
 | **Cliente** | Weber Escavações |
 | **Contato** | `A PREENCHER` (nome, WhatsApp) |
-| **Site no ar** | `A PREENCHER` |
-| **Entregue em** | `A PREENCHER` |
-| **Domínio** | `A PREENCHER` (hoje em weber-escavacoes.vercel.app) |
-| **Registrado em** | `A PREENCHER` |
-| **Renova em** | `A PREENCHER` |
-| **Quem paga o domínio** | `A PREENCHER` |
+| **Situação** | **Em desenvolvimento** — ver "Pendências antes de publicar" |
+| **Iniciado em** | 16/11/2026 |
+| **Domínio** | ainda não definido (hoje em `weber-escavacoes.vercel.app`) |
+| **Registrado em** | — (sem domínio próprio ainda) |
+| **Renova em** | — |
+| **Quem paga o domínio** | a definir com o cliente |
 | **Hospedagem** | Vercel — **rever**: o plano Hobby é de uso não-comercial, migrar para Cloudflare Pages |
 | **Custo da hospedagem** | plano gratuito |
 | **Banco / Supabase** | Supabase, plano gratuito — banco, login do painel, fotos e Edge Function |
 | **Analytics** | Google Analytics 4 (`VITE_GA_ID`) |
-| **Manutenção combinada** | `A PREENCHER` |
-| **Valor mensal** | `A PREENCHER` |
+| **Manutenção combinada** | a combinar na entrega |
+| **Valor mensal** | a combinar na entrega |
 | **O cliente edita sozinho** | orçamentos pelo painel `/admin`; textos e fotos só por código |
 
 ### Como publicar uma alteração
