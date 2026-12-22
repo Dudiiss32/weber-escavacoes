@@ -2,6 +2,43 @@
 
 React + Vite + TypeScript + CSS puro. Backend no Supabase (banco, login do painel, fotos e Edge Function). Hospedagem na Vercel.
 
+
+## Ficha do projeto
+
+> Preencher e manter atualizado. É o que o "eu do futuro" vai ler quando
+> precisar mexer neste site depois de meses sem abrir.
+
+| | |
+| --- | --- |
+| **Cliente** | Weber Escavações |
+| **Contato** | `A PREENCHER` (nome, WhatsApp) |
+| **Site no ar** | `A PREENCHER` |
+| **Entregue em** | `A PREENCHER` |
+| **Domínio** | `A PREENCHER` (hoje em weber-escavacoes.vercel.app) |
+| **Registrado em** | `A PREENCHER` |
+| **Renova em** | `A PREENCHER` |
+| **Quem paga o domínio** | `A PREENCHER` |
+| **Hospedagem** | Vercel — **rever**: o plano Hobby é de uso não-comercial, migrar para Cloudflare Pages |
+| **Custo da hospedagem** | plano gratuito |
+| **Banco / Supabase** | Supabase, plano gratuito — banco, login do painel, fotos e Edge Function |
+| **Analytics** | Google Analytics 4 (`VITE_GA_ID`) |
+| **Manutenção combinada** | `A PREENCHER` |
+| **Valor mensal** | `A PREENCHER` |
+| **O cliente edita sozinho** | orçamentos pelo painel `/admin`; textos e fotos só por código |
+
+### Como publicar uma alteração
+
+Push na branch principal publica pela Vercel. Build: `npm run build` (confere tipos e gera `dist/`).
+
+### Para onde vai o formulário
+
+Edge Function `supabase/functions/orcamento`, que grava no banco e dispara e-mail. Sem Supabase configurado, abre o WhatsApp com a mensagem pronta (`VITE_WHATSAPP_NUMBER`).
+
+### Senhas e acessos
+
+Não ficam aqui. Estão no gerenciador de senhas, na entrada "Weber Escavações".
+
+---
 ```bash
 npm install
 npm run dev      # http://localhost:5173
